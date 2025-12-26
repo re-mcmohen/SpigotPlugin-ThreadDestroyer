@@ -1,0 +1,46 @@
+name: ThreadDestroyer
+version: '1.1'
+main: top.mcmohen.threadDestroyer.ThreadDestroyer
+api-version: '1.21'
+
+commands:
+    dstart:
+        description: 开启线程阻塞者
+        usage: /dstart
+        permission: threadDestroyer.op
+
+    dstop:
+        description: 关闭线程阻塞者
+        usage: /dstop
+        permission: threadDestroyer.op
+
+    dhelp:
+        description: 显示帮助信息
+        usage: /dhelp
+        permission: threadDestroyer.all
+
+    dlist:
+        description: 显示当前阻塞的容器类型
+        usage: /dlist
+        permission: threadDestroyer.all
+
+    dcfg:
+        description: 修改配置
+        usage: /dcfg
+        permission: threadDestroyer.op
+
+    dreload:
+        description: 重载配置文件
+        usage: /dreload
+        permission: threadDestroyer.op
+
+permissions:
+    threadDestroyer.op:
+        description: Allows the use of the /dstart & /dstop command.
+        default: op
+
+    threadDestroyer.all:
+        description: Allow all users to use.
+        default: true
+
+

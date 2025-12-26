@@ -1,0 +1,18 @@
+# Configuration for ThreadDestroyer ChestBlocker
+# Enable/disable blocking per container type
+containers:
+  chest: true
+  trapped_chest: true
+  barrel: true
+  ender_chest: true
+  shulker_box: true
+
+# Blocking duration in ticks (20 ticks = 1 second)
+ticks: 20
+
+# 是否开启随机模式(即从0-ticks中随机选择一个值作为阻塞时间)
+random_mode: false
+
+# 是否在阻塞时发送消息给玩家
+send_message: false
+
